@@ -1,0 +1,15 @@
+# depslib dependency file v1.0
+1759909272 source:c:\users\david\onedrive\desktop\code\tictax\main.c
+	<stdio.h>
+	<stdlib.h>
+	"function.h"
+
+1759912568 source:c:\users\david\onedrive\desktop\code\tictax\functions.c
+	<stdio.h>
+	<stdlib.h>
+	"function.h"
+
+1759236852 c:\users\david\onedrive\desktop\code\tictax\functions.h
+
+1759844713 c:\users\david\onedrive\desktop\code\tictax\function.h
+
